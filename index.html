@@ -3,76 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NabiganjX — নবীগঞ্জের মানুষের জন্য একটি স্থানীয় অনলাইন মার্কেটপ্লেসের পরিকল্পনা।">
-<title>NabiganjX | Project Plan</title>
+<meta name="description" content="নবীগঞ্জের জন্য তৈরি NabiganjX ও Nabiganj Parcel — দুটি উদ্যোগের একক পরিকল্পনা পোর্টাল।">
+<title>Nabiganj Projects | নবীগঞ্জের উদ্যোগ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#10233f;--blue:#193d64;--gold:#c9a96e;--ink:#17263b;--muted:#66758a;--bg:#f4f6fa;--line:#e6ebf2;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Hind Siliguri',sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{background:rgba(16,35,63,.97);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 8px 30px #10233f22}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font:800 25px Inter,sans-serif;letter-spacing:-1px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:20px;font-size:14px;color:#e3eaf3}.navlinks a:hover{color:var(--gold)}
-.hero{background:linear-gradient(120deg,#10233f 0%,#193d64 68%,#24517a 100%);color:white;padding:76px 0 70px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff20;border-radius:50%;right:-110px;top:-180px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
-.eyebrow{display:inline-block;color:var(--gold);font:700 12px Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;border:1px solid #c9a96e66;padding:7px 12px;border-radius:30px}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:22px 0 16px;letter-spacing:-1px}h1 span{color:var(--gold);font-family:Inter,sans-serif}.hero p{font-size:19px;color:#e3eaf3;max-width:680px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:10px;font-weight:700;border:1px solid transparent;cursor:pointer;font-family:inherit;font-size:15px}.btn.gold{background:var(--gold);color:#10233f}.btn.ghost{border-color:#ffffff66;color:white}.btn:hover{transform:translateY(-1px)}
-section{padding:62px 0}.section-head{max-width:720px;margin-bottom:28px}.kicker{font:700 11px Inter,sans-serif;color:#9b7a42;letter-spacing:1.8px;text-transform:uppercase}.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px;box-shadow:0 8px 25px #10233f08}.icon{width:45px;height:45px;display:grid;place-items:center;background:#f5f0e6;border-radius:13px;font-size:23px;margin-bottom:13px}.card h3{margin:0 0 7px;color:var(--navy);font-size:20px}.card p{margin:0;color:var(--muted);font-size:15px}
-.goal{background:#fff}.goalbox{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.goalcopy{font-size:18px;color:#526176}.goalcopy strong{color:var(--navy)}.highlight{background:var(--navy);color:#fff;padding:28px;border-radius:18px}.highlight .big{font:800 36px Inter,sans-serif;color:var(--gold)}.highlight p{margin:6px 0 0;color:#e0e8f1}
-.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.step{background:#fff;border:1px solid var(--line);padding:19px;border-radius:14px;display:flex;gap:14px}.num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:700 14px Inter}.step h3{margin:0 0 4px;color:var(--navy);font-size:18px}.step p{margin:0;color:var(--muted);font-size:15px}
-.audience{background:#edf1f6}.audience .card{box-shadow:none}.note{border-left:4px solid var(--gold);padding:14px 18px;background:#fff8eb;color:#665333;border-radius:0 10px 10px 0;margin-top:20px}
-.flow{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.pill{background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 15px;font-weight:600;color:var(--navy)}.arrow{color:var(--gold);font-weight:800}
-.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.phase{background:white;border-radius:15px;padding:22px;border-top:4px solid var(--gold)}.phase small{color:#9b7a42;font:700 11px Inter;letter-spacing:1px}.phase h3{color:var(--navy);margin:8px 0}.phase ul{padding-left:19px;color:var(--muted);margin:0}
-footer{background:#0b1a2e;color:#dce5ef;padding:38px 0;text-align:center}footer strong{font:800 22px Inter;color:white}footer strong span{color:var(--gold)}footer p{margin:8px 0 0;color:#9eafc2;font-size:14px}
-.topbtn{position:fixed;bottom:18px;right:18px;border:0;border-radius:50%;width:44px;height:44px;background:var(--gold);color:var(--navy);font-size:20px;cursor:pointer;box-shadow:0 5px 18px #0002}
-@media(max-width:800px){.navlinks{display:none}.grid{grid-template-columns:repeat(2,1fr)}.goalbox{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr}.hero{padding:58px 0}.steps{grid-template-columns:1fr}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}section{padding:46px 0}.section-head h2{font-size:29px}.hero p{font-size:17px}.nav{height:62px}}
-@media print{header,.hero-actions,.topbtn{display:none}.hero{padding:30px 0}section{padding:28px 0}body{background:#fff}.card,.phase{break-inside:avoid}}
+:root{--navy:#08172d;--navy2:#102844;--blue:#2878d0;--teal:#16a6a0;--gold:#e5bd72;--ink:#17283d;--muted:#66768b;--paper:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',Inter,sans-serif;background:var(--paper);color:var(--ink)}a{text-decoration:none;color:inherit}
+.hero{background:radial-gradient(circle at 85% 20%,#1d5770 0,transparent 34%),linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:56px 20px 76px;text-align:center}
+.wrap{max-width:1080px;margin:auto}.eyebrow{display:inline-block;border:1px solid #ffffff35;border-radius:30px;padding:7px 15px;color:#d9e8f8;font-size:14px;letter-spacing:.3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.13;margin:22px 0 12px;font-weight:700}.hero p{max-width:650px;margin:0 auto;color:#d3dfed;font-size:18px;line-height:1.7}.gold{color:var(--gold)}
+main{max-width:1000px;margin:-38px auto 0;padding:0 18px 48px;position:relative}.intro{text-align:center;margin:0 auto 24px;color:var(--muted);font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid #e5ebf2;border-radius:22px;padding:28px;box-shadow:0 18px 48px #10284412;display:flex;flex-direction:column;min-height:320px;transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 55px #10284420}.symbol{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;font-size:29px;margin-bottom:18px}.x .symbol{background:#e8f1ff}.parcel .symbol{background:#e4f7f3}
+.tag{font:700 12px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue)}.parcel .tag{color:#0b8d84}
+h2{font-size:27px;margin:8px 0 9px}.card p{color:var(--muted);font-size:16px;line-height:1.65;margin:0 0 20px}.features{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 23px}.features span{font-size:13px;background:#f1f5f9;color:#526277;border-radius:30px;padding:6px 11px}
+.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:12px;background:var(--blue);color:white;font-weight:700;font-size:16px}.parcel .btn{background:#0b9289}.btn span{font-size:20px;transition:.2s}.btn:hover span{transform:translateX(4px)}
+.note{margin:24px auto 0;text-align:center;color:#718096;font-size:14px;line-height:1.6}.footer{text-align:center;padding:24px 16px 34px;color:#8290a2;font-size:13px}
+@media(max-width:680px){.hero{padding:42px 18px 65px}.cards{grid-template-columns:1fr}.card{min-height:unset;padding:24px}.hero p{font-size:16px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">Nabiganj<span>X</span></a><nav class="navlinks"><a href="#goal">মূল লক্ষ্য</a><a href="#benefit">কারা উপকৃত</a><a href="#work">কীভাবে কাজ করবে</a><a href="#roadmap">পরিকল্পনা</a></nav><button class="btn gold" onclick="window.print()">Print / PDF</button></div></header>
-<main id="home">
-<div class="hero"><div class="wrap"><span class="eyebrow">LOCAL DIGITAL MARKETPLACE · PROJECT PLAN</span><h1>নবীগঞ্জের বাজার,<br><span>এখন আপনার হাতেই।</span></h1><p>NabiganjX হলো নবীগঞ্জের জন্য একটি প্রস্তাবিত অনলাইন মার্কেটপ্লেস—যেখানে স্থানীয় দোকানদার ও সাধারণ মানুষ নিজেদের পণ্য অনলাইনে বিক্রি করতে পারবেন, আর ক্রেতারা সহজে পণ্য খুঁজে অর্ডার করতে পারবেন।</p><div class="hero-actions"><a class="btn gold" href="#goal">পরিকল্পনা দেখুন ↓</a><a class="btn ghost" href="#benefit">কারা উপকৃত হবেন?</a></div></div></div>
-<section class="goal" id="goal"><div class="wrap goalbox"><div><div class="section-head"><span class="kicker">OUR MAIN PURPOSE</span><h2>আমাদের মূল লক্ষ্য</h2></div><div class="goalcopy"><p><strong>নবীগঞ্জের মানুষের জন্য একটি সহজ, নির্ভরযোগ্য ও সবার জন্য উন্মুক্ত ডিজিটাল বাজার তৈরি করা।</strong></p><p>যাদের দোকান আছে, তারা অনলাইনে নিজেদের দোকান চালাতে পারবেন। যাদের দোকান নেই, তারাও ঘরে তৈরি পণ্য, নিজের তৈরি জিনিস অথবা ভালো অবস্থায় থাকা নতুন/অব্যবহৃত পণ্য বিক্রির সুযোগ পাবেন। একই জায়গা থেকে ক্রেতারা স্থানীয় পণ্য খুঁজে অর্ডার করতে পারবেন।</p><p>আমাদের উদ্দেশ্য শুধু পণ্য কেনাবেচা নয়—স্থানীয় ব্যবসাকে ডিজিটাল করা, নতুন বিক্রেতা তৈরি করা এবং নবীগঞ্জের ভেতরে বাণিজ্যের সুযোগ বাড়ানো।</p></div></div><div class="highlight"><div class="big">এক প্ল্যাটফর্ম</div><p>স্থানীয় দোকান, ঘরে তৈরি পণ্য, সাধারণ বিক্রেতা, ক্রেতা ও ডেলিভারি—সবাইকে একটি ব্যবস্থার মধ্যে যুক্ত করার পরিকল্পনা।</p></div></div></section>
-<section id="benefit"><div class="wrap"><div class="section-head"><span class="kicker">WHO BENEFITS</span><h2>কারা কারা উপকৃত হবেন?</h2><p>NabiganjX-এ অংশ নেওয়ার সুযোগ থাকবে নবীগঞ্জের বিভিন্ন শ্রেণির মানুষের জন্য।</p></div><div class="grid">
-<div class="card"><div class="icon">🏪</div><h3>স্থানীয় দোকানদার</h3><p>নিজেদের দোকান ও পণ্য অনলাইনে তুলে আরও বেশি ক্রেতার কাছে পৌঁছাতে পারবেন।</p></div>
-<div class="card"><div class="icon">🏠</div><h3>গৃহিণী ও ঘরে থাকা মানুষ</h3><p>ঘরে তৈরি খাবার, পোশাক, হস্তশিল্প বা নিজের তৈরি পণ্য বিক্রির সুযোগ পাবেন।</p></div>
-<div class="card"><div class="icon">🎓</div><h3>শিক্ষার্থী ও তরুণরা</h3><p>ছোট পরিসরে বিক্রি শুরু করে ব্যবসা শেখা ও নিজের উদ্যোগ গড়ার সুযোগ পাবেন।</p></div>
-<div class="card"><div class="icon">🌱</div><h3>বেকার ও নতুন উদ্যোক্তা</h3><p>দোকান ছাড়াই পণ্য বিক্রি শুরু করার একটি সম্ভাব্য প্ল্যাটফর্ম পাবেন। আয় নিশ্চিত নয়; সুযোগ তৈরি করাই লক্ষ্য।</p></div>
-<div class="card"><div class="icon">🎁</div><h3>সাধারণ মানুষ</h3><p>উপহার পাওয়া নতুন বা অব্যবহৃত জিনিস এবং ভালো অবস্থায় থাকা ব্যবহৃত পণ্য সঠিক বিবরণ দিয়ে বিক্রি করতে পারবেন।</p></div>
-<div class="card"><div class="icon">🛒</div><h3>ক্রেতারা</h3><p>নবীগঞ্জের বিভিন্ন বিক্রেতার পণ্য এক জায়গায় দেখে পছন্দমতো অর্ডার করতে পারবেন।</p></div>
-<div class="card"><div class="icon">📦</div><h3>ডেলিভারি কর্মী</h3><p>স্থানীয় অর্ডার সংগ্রহ ও পৌঁছে দেওয়ার কাজে যুক্ত হওয়ার সম্ভাবনা তৈরি হবে।</p></div>
-<div class="card"><div class="icon">🤝</div><h3>স্থানীয় উৎপাদক ও কারিগর</h3><p>নিজেদের তৈরি পণ্য সরাসরি স্থানীয় ক্রেতাদের সামনে তুলে ধরতে পারবেন।</p></div>
-<div class="card"><div class="icon">🏘️</div><h3>নবীগঞ্জের স্থানীয় অর্থনীতি</h3><p>স্থানীয় কেনাবেচা, পরিচিত ব্যবসা ও উদ্যোক্তাদের মধ্যে ডিজিটাল যোগাযোগ বাড়তে পারে।</p></div>
-</div></div></section>
-<section id="work"><div class="wrap"><div class="section-head"><span class="kicker">HOW IT WORKS</span><h2>প্ল্যাটফর্মটি কীভাবে কাজ করবে?</h2><p>ক্রেতা, বিক্রেতা ও ডেলিভারি ব্যবস্থাকে সহজভাবে যুক্ত করার প্রস্তাব।</p></div><div class="steps">
-<div class="step"><div class="num">01</div><div><h3>বিক্রেতা নিবন্ধন</h3><p>দোকানদার বা সাধারণ ব্যক্তি বিক্রেতা হিসেবে আবেদন করবেন। প্রয়োজনীয় তথ্য যাচাই করে অনুমোদন দেওয়া হবে।</p></div></div>
-<div class="step"><div class="num">02</div><div><h3>পণ্য প্রকাশ</h3><p>বিক্রেতা পণ্যের ছবি, দাম, বিবরণ, অবস্থা ও মজুতের তথ্য দেবেন।</p></div></div>
-<div class="step"><div class="num">03</div><div><h3>ক্রেতার অর্ডার</h3><p>ক্রেতা পণ্য বেছে অর্ডার করবেন। শুরুতে Cash on Delivery (COD) রাখা যেতে পারে।</p></div></div>
-<div class="step"><div class="num">04</div><div><h3>অর্ডার নিশ্চিত ও সংগ্রহ</h3><p>বিক্রেতা অর্ডার নিশ্চিত করবেন এবং পণ্য প্যাকেট করে ডেলিভারির জন্য প্রস্তুত করবেন।</p></div></div>
-<div class="step"><div class="num">05</div><div><h3>ডেলিভারি</h3><p>স্থানীয় ডেলিভারি কর্মী ক্রেতার ঠিকানায় পণ্য পৌঁছে দেবেন।</p></div></div>
-<div class="step"><div class="num">06</div><div><h3>পেমেন্ট ও সেবা</h3><p>অর্ডার সম্পন্ন হলে বিক্রেতার পাওনা, প্ল্যাটফর্মের কমিশন এবং অভিযোগ/রিটার্ন নীতিমালা অনুযায়ী হিসাব হবে।</p></div></div>
-</div><div class="note"><strong>বিশ্বাসযোগ্যতা জরুরি:</strong> প্রতিটি পণ্যের সঠিক বিবরণ, ব্যবহৃত পণ্যের অবস্থা, বিক্রেতার পরিচয়, ডেলিভারি চার্জ, রিটার্ন ও অভিযোগের নিয়ম স্পষ্টভাবে দেখাতে হবে।</div></div></section>
-<section class="audience"><div class="wrap"><div class="section-head"><span class="kicker">BUSINESS MODEL</span><h2>আয়ের সম্ভাব্য উপায়</h2><p>প্ল্যাটফর্ম পরিচালনা ও উন্নয়নের খরচ মেটাতে কয়েকটি সম্ভাব্য আয়ের ব্যবস্থা।</p></div><div class="grid">
-<div class="card"><div class="icon">％</div><h3>বিক্রির কমিশন</h3><p>সফলভাবে সম্পন্ন হওয়া অর্ডারের ওপর নির্ধারিত হারে কমিশন।</p></div>
-<div class="card"><div class="icon">⭐</div><h3>মাসিক বিক্রেতা প্যাকেজ</h3><p>বিনামূল্যের প্রাথমিক প্যাকেজের পাশাপাশি অতিরিক্ত সুবিধাসহ ঐচ্ছিক পেইড প্যাকেজ।</p></div>
-<div class="card"><div class="icon">📣</div><h3>প্রচার ও বিজ্ঞাপন</h3><p>দোকান বা পণ্যের স্পনসরড প্রচারের ব্যবস্থা—নীতিমালা মেনে।</p></div>
-</div><div class="note">কমিশন ও মাসিক ফি এখনো চূড়ান্ত নয়। স্থানীয় বিক্রেতাদের মতামত নিয়ে এমন মূল্য নির্ধারণ করতে হবে, যাতে ছোট বিক্রেতারাও অংশ নিতে পারেন।</div></div></section>
-<section id="roadmap"><div class="wrap"><div class="section-head"><span class="kicker">PROPOSED ROADMAP</span><h2>কাজ শুরুর ধাপ</h2><p>একবারে বড় পরিসরে নয়—পরীক্ষা করে ধাপে ধাপে এগোনোর পরিকল্পনা।</p></div><div class="roadmap">
-<div class="phase"><small>PHASE 01</small><h3>পরিকল্পনা ও মতামত</h3><ul><li>প্ল্যানার ও স্থানীয় মানুষের মতামত নেওয়া</li><li>বিক্রেতা ও ক্রেতার চাহিদা বোঝা</li><li>নিয়ম, কমিশন ও ডেলিভারি পরিকল্পনা</li></ul></div>
-<div class="phase"><small>PHASE 02</small><h3>প্রাথমিক সংস্করণ</h3><ul><li>ওয়েবসাইট ও বিক্রেতা নিবন্ধন</li><li>পণ্য, অর্ডার ও অ্যাডমিন ব্যবস্থা</li><li>সীমিত এলাকায় পরীক্ষামূলক চালু</li></ul></div>
-<div class="phase"><small>PHASE 03</small><h3>পরীক্ষা ও সম্প্রসারণ</h3><ul><li>ব্যবহারকারীর মতামত অনুযায়ী উন্নয়ন</li><li>ডেলিভারি ও পেমেন্ট উন্নত করা</li><li>চাহিদা অনুযায়ী নতুন সুবিধা যোগ</li></ul></div>
-</div></div></section>
-<section><div class="wrap"><div class="section-head"><span class="kicker">TEAM DISCUSSION</span><h2>প্ল্যানারদের আলোচনার বিষয়</h2><p>প্রকল্প শুরু করার আগে টিমের সবার মতামত ও সিদ্ধান্ত প্রয়োজন।</p></div><div class="grid">
-<div class="card"><h3>১. বাস্তব চাহিদা</h3><p>নবীগঞ্জের মানুষ কোন পণ্য অনলাইনে কিনতে বা বিক্রি করতে আগ্রহী?</p></div>
-<div class="card"><h3>২. ডেলিভারি ব্যবস্থা</h3><p>কোন কোন এলাকায়, কীভাবে এবং কত খরচে পণ্য পৌঁছানো সম্ভব?</p></div>
-<div class="card"><h3>৩. নিরাপত্তা ও নিয়ম</h3><p>বিক্রেতা যাচাই, পণ্যের মান, পেমেন্ট, রিটার্ন ও অভিযোগ কীভাবে পরিচালিত হবে?</p></div>
-</div><div class="note"><strong>এটি একটি প্রাথমিক প্রস্তাবনা:</strong> NabiganjX এখনো পরিকল্পনা পর্যায়ে। টিমের আলোচনা, বাজার যাচাই, প্রয়োজনীয় অনুমতি ও প্রস্তুতির পরই বাস্তবায়নের সিদ্ধান্ত নেওয়া হবে। বিক্রেতা বা ক্রেতার আয়/লাভ নিশ্চিত বলে কোনো প্রতিশ্রুতি দেওয়া হচ্ছে না।</div></div></section>
-</main>
-<footer><div class="wrap"><strong>Nabiganj<span>X</span></strong><p>নবীগঞ্জের বাজার, এখন আপনার হাতেই।</p><p>Project Planning Document · Prepared for team discussion</p></div></footer>
-<button class="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+<header class="hero"><div class="wrap"><span class="eyebrow">NABIGANJ • LOCAL INNOVATION</span><h1>নবীগঞ্জের জন্য<br><span class="gold">দুটি নতুন উদ্যোগ</span></h1><p>একটি জায়গা থেকেই NabiganjX এবং Nabiganj Parcel-এর পরিকল্পনা, লক্ষ্য ও বিস্তারিত তথ্য দেখুন। আপনার পছন্দের উদ্যোগে ক্লিক করুন।</p></div></header>
+<main><p class="intro">আপনি কোন উদ্যোগটির বিস্তারিত পরিকল্পনা দেখতে চান?</p>
+<section class="cards">
+<article class="card x"><div class="symbol">🛍️</div><div class="tag">LOCAL MARKETPLACE</div><h2>NabiganjX</h2><p>নবীগঞ্জের দোকানদার ও সাধারণ বিক্রেতাদের পণ্য এক অনলাইন মার্কেটপ্লেসে তুলে ধরার পরিকল্পনা। স্থানীয় ক্রেতা ও বিক্রেতাদের সংযুক্ত করাই লক্ষ্য।</p><div class="features"><span>🛒 অনলাইন বাজার</span><span>🏪 স্থানীয় বিক্রেতা</span><span>💳 COD পরিকল্পনা</span></div><a class="btn" href="./nabiganjx.html">NabiganjX পরিকল্পনা দেখুন <span>→</span></a></article>
+<article class="card parcel"><div class="symbol">📦</div><div class="tag">LOCAL DELIVERY NETWORK</div><h2>Nabiganj Parcel</h2><p>নবীগঞ্জের ইউনিয়ন ও গ্রামজুড়ে পার্সেল সংগ্রহ এবং ঘরে পৌঁছে দেওয়ার একটি স্থানীয় ডেলিভারি নেটওয়ার্ক গড়ে তোলার পরিকল্পনা।</p><div class="features"><span>🚚 পার্সেল ডেলিভারি</span><span>🤝 স্থানীয় কর্মসংস্থান</span><span>📍 ইউনিয়নভিত্তিক সেবা</span></div><a class="btn" href="https://amiraitsolution-ctrl.github.io/nabiganj-parcel-planner/">Nabiganj Parcel পরিকল্পনা দেখুন <span>→</span></a></article>
+</section>
+<p class="note">দুটি উদ্যোগের বিস্তারিত পরিকল্পনা আলাদা পেজে রাখা হয়েছে। এটি একটি পরিকল্পনা পোর্টাল—কোনো সেবা এখনো চালু হয়েছে বলে দাবি করা হচ্ছে না।</p>
+</main><footer class="footer">© Nabiganj Projects • পরিকল্পনা ও উন্নয়নের পথে নবীগঞ্জ</footer>
 </body></html>
